@@ -1,0 +1,35 @@
+~~ ==========================================
+~~ TESTE 2: LÓGICA E FLUXO DE CONTROLE
+~~ ==========================================
+
+cria idade = 20 .
+cria temCarteira = 1 . ~~ Vamos usar 1 como Verdadeiro
+
+~~ 1. Testando operador E (AND) e bloco SE
+se idade >= 18 E temCarteira == 1 [
+    exibe(111) . ~~ 111: Pode dirigir
+] senao [
+    exibe(0) .   ~~ 0: Não pode dirigir
+]
+
+~~ 2. Testando operador OU (OR)
+cria dia = 6 . ~~ 6 representa Sábado
+se dia == 6 OU dia == 7 [
+    exibe(999) . ~~ 999: É fim de semana!
+] senao [
+    exibe(1) .   ~~ 1: Dia útil
+]
+
+~~ 3. Testando operador NAO (NOT)
+cria chovendo = 0 . ~~ 0 como Falso
+se NAO chovendo [
+    exibe(888) . ~~ 888: Pode ir à praia, não está chovendo
+]
+
+~~ 4. Testando condições que dão falso (para testar o SENAO)
+cria saldo = 50 .
+se saldo > 100 [
+    exibe(1) .
+] senao [
+    exibe(404) . ~~ 404: Saldo insuficiente
+]

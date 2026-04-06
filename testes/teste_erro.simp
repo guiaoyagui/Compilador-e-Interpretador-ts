@@ -1,0 +1,23 @@
+~~ ==========================================
+~~ TESTE 3: RECUPERAÇÃO DE ERROS (PANIC MODE)
+~~ ==========================================
+
+~~ 1. Um comando válido normal para começar
+cria a = 10 .
+exibe(a) .
+
+~~ 2. ERRO PROPOSITIVO 1: Faltou o sinal de '=' na atribuição
+cria b 20 .  
+~~ ^^^ O Parser vai gritar erro aqui, mas NÃO PODE travar o programa!
+
+~~ 3. A PROVA DE FOGO: 
+~~ Como o Panic Mode pulou o erro acima e sincronizou no '.', 
+~~ esta linha abaixo DEVE ser executada perfeitamente!
+cria c = 30 .
+exibe(c) .
+
+~~ 4. ERRO PROPOSITIVO 2: Dois operadores matemáticos juntos (Sintaxe inválida)
+cria d = 5 + * 2 .
+
+~~ 5. Sobrevivemos a mais um erro! Imprimindo o sucesso final:
+exibe(999) .

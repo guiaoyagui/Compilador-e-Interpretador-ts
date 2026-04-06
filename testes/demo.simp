@@ -1,0 +1,27 @@
+~~ ==========================================
+~~ DEMONSTRAÇÃO DA LINGUAGEM "SIMPLES"
+~~ ==========================================
+
+cria nota1 = 8 .
+cria nota2 = 5 .
+cria nota3 = 9 .
+
+~~ Testando precedência: os parênteses resolvem primeiro, depois a divisão
+cria media = (nota1 + nota2 + nota3) / 3 .
+cria presenca = 80 .
+
+~~ Testando operadores relacionais e lógicos
+se media >= 6 E presenca >= 75 [
+    ~~ 1 representa Aprovado
+    cria status = 1 . 
+    exibe(status) .
+] senao [
+    ~~ 0 representa Reprovado
+    cria status = 0 . 
+    exibe(status) .
+]
+
+~~ Testando matemática complexa sem parênteses: multiplicacao e divisao primeiro
+cria calculoComplexo = 10 + 5 * 2 - 8 / 4 .
+~~ O resultado deve ser: 10 + 10 - 2 = 18
+exibe(calculoComplexo) .

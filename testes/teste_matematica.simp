@@ -1,0 +1,20 @@
+~~ ==========================================
+~~ TESTE 1: MATEMÁTICA E PRECEDÊNCIA
+~~ ==========================================
+
+~~ 1. Operações Básicas
+exibe(10 + 5) .        ~~ Esperado: 15
+exibe(20 - 8) .        ~~ Esperado: 12
+
+~~ 2. Precedência de Operadores (* e / resolvem antes de + e -)
+exibe(10 + 5 * 2) .    ~~ Esperado: 20 (e não 30)
+exibe(50 - 10 / 2 + 5) . ~~ Esperado: 50 (50 - 5 + 5)
+
+~~ 3. Uso de Parênteses para alterar a precedência
+exibe((10 + 5) * 2) .  ~~ Esperado: 30
+
+~~ 4. Operador Módulo (Resto da divisão)
+exibe(10 % 3) .        ~~ Esperado: 1
+
+~~ 5. Número Negativo (Operador Unário)
+exibe(-15 + 5) .       ~~ Esperado: -10
