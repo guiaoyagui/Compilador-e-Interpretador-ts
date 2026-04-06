@@ -1,27 +1,27 @@
-# Compilador / Interpretador da Linguagem "Simples"
+# 🚀 SimpLang: Compilador e Interpretador Educacional
 
-Este projeto implementa o front-end de um compilador (Lexer e Parser gerando AST) e um Interpretador tree-walk para a linguagem original "Simples". Desenvolvido em TypeScript.
+Este projeto é uma implementação de um compilador e interpretador para a linguagem **Simp**, desenvolvido como requisito para a disciplina de **Construção de Interpretadores e Compiladores**.
 
-## Pré-requisitos
-* Node.js instalado na máquina.
+O sistema foi construído em **TypeScript** e utiliza uma arquitetura clássica de compiladores, incluindo análise léxica, sintática (via Descida Recursiva) e um interpretador de árvore (Tree-Walk).
 
-## Como preparar o ambiente (Build)
-Abra o terminal na pasta do projeto e instale as dependências:
-\`\`\`bash
-npm install
-\`\`\`
+## 🛠️ Tecnologias Utilizadas
+* **TypeScript**: Linguagem base para tipagem estática e segurança.
+* **Node.js**: Ambiente de execução.
+* **ts-node**: Para execução direta dos arquivos TypeScript.
 
-## Como executar o programa-exemplo
-Utilizamos o `ts-node` para compilar e executar em tempo real com um único comando. Para rodar o arquivo de demonstração principal, execute:
+## 🏗️ Arquitetura do Projeto
+1. **Lexer**: Transforma o código-fonte em uma corrente de Tokens.
+2. **Parser**: Valida a gramática e constrói a **AST (Abstract Syntax Tree)**.
+3. **Interpreter**: Executa a lógica da AST e gerencia a Tabela de Símbolos (memória).
+4. **Panic Mode**: Sistema de recuperação de erros que permite ao parser continuar a análise após encontrar falhas sintáticas.
 
-\`\`\`bash
-npx ts-node index.ts demo.simp
-\`\`\`
+## 🚀 Como Executar
 
-## Executando os arquivos de teste
-O projeto acompanha arquivos de teste que cobrem as exigências técnicas (entradas válidas e recuperação de erro).
+### Pré-requisitos
+Certifique-se de ter o [Node.js](https://nodejs.org/) instalado.
 
-Para rodar os testes, utilize a mesma estrutura de comando:
-\`\`\`bash
-npx ts-node index.ts <nome_do_arquivo>
-\`\`\`
+### Instalação
+1. Clone o repositório.
+2. Instale as dependências:
+   ```bash
+   npm install
