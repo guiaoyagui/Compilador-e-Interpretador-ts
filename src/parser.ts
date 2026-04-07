@@ -29,10 +29,7 @@ export class Parser {
     }
   }
 
-  // ==========================================
-  // ESTRATÉGIA DE RECUPERAÇÃO (PANIC MODE)
-  // ==========================================
-  // O professor exigiu: "reportar token/posição e continuar até próximo statement."
+
   private sincronizar(): void {
     this.avancar(); // Pula o token que causou o erro
 
@@ -57,7 +54,6 @@ export class Parser {
       try {
         comandos.push(this.comando());
       } catch (erro: any) {
-        // Captura o erro, imprime a posição (exigência do professor) e entra em Panic Mode
         console.error(erro.message);
         this.sincronizar();
       }
